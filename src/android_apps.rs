@@ -53,7 +53,31 @@ pub fn get_android_apps_data() -> Vec<AndroidAppData> {
         privay_url: cribbage_matrix_privacy_url,
     };
 
+
+    // CRIBBETRIS MATRIX DATA
+
+
+    let cribbetris_links: Vec<Link> = vec![
+        Link {
+            url: "#".to_string(),
+            title: "COMING SOON!".to_string(),
+        },
+    ];
+
+    let cribbetris_privacy_url: String = "/static/cribbetris_privacy_policy.html".to_string();
+
+    let cribbetris_data: AndroidAppData = AndroidAppData {
+        title: "Cribbetris".to_string(),
+        description: "Cribbage meets Tetris!".to_string(),
+        download_links: cribbetris_links,
+        image_filename: "cribbetris_icon.png".to_string(),
+        privay_url: cribbetris_privacy_url,
+    };
+
     vec![
-        cribbage_matrix_data
+        cribbage_matrix_data,
+        cribbetris_data
     ]
+
+
 }

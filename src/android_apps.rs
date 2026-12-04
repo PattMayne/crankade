@@ -59,8 +59,8 @@ pub fn get_android_apps_data() -> Vec<AndroidAppData> {
 
     let cribbetris_links: Vec<Link> = vec![
         Link {
-            url: "#".to_string(),
-            title: "COMING SOON!".to_string(),
+            url: "https://play.google.com/store/apps/details?id=com.crankade.cribbetris".to_string(),
+            title: "Google Play".to_string(),
         },
     ];
 
